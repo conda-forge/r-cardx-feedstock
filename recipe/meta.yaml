@@ -1,4 +1,4 @@
-{% set version = "0.3.4" %}
+{% set version = "0.3.5" %}
 {% set posix = 'm2-' if win else '' %}
 
 package:
@@ -9,7 +9,7 @@ source:
   url:
     - {{ cran_mirror }}/src/contrib/cardx_{{ version }}.tar.gz
     - {{ cran_mirror }}/src/contrib/Archive/cardx/cardx_{{ version }}.tar.gz
-  sha256: a6c1d545c315f8aca529b4bd3942193c7a6cac80cefa1cb56d3c56cda6d0f5ac
+  sha256: 0960db0bf7f8eb20a42fb61fc1202ca2ae050fa34889cdad5deb8adc0bf9b20c
 
 build:
   number: 0
