@@ -3,7 +3,7 @@
 
 package:
   name: r-cardx
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: a6c1d545c315f8aca529b4bd3942193c7a6cac80cefa1cb56d3c56cda6d0f5ac
 
 build:
-  number: 0
+  number: 1
   noarch: generic
   rpaths:
     - lib/R/lib/
